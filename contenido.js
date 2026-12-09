@@ -43,7 +43,7 @@ window.CALENDARIO = {
     6: { titulo: "Día 6", icono: "🍫", mensaje: "Lo que no te he dicho: te admiro muchisimo como mujer y la persona tan fuerte que has sido ~~porque pegas duro jajajaja~~, a pesar de haber pasado por momentos dificiles, sigues teniendo esa energía y alegría que te caracteriza." },
     7: { titulo: "Día 7", icono: "🕯️", mensaje: "Nuestro primer día de velitas juntos!!, vamos a hacer este día muy especial.  ;)" /*, video: "https://www.youtube.com/watch?v=..." */ },
     8: { titulo: "Día 8", icono: "🌙", mensaje: "**Un recuerdo...**", foto:    "fotos/foto1.jpg" },
-    9: { titulo: "Día 9", icono: "🎟️", mensaje: "Pronto…", foto: "fotos/vale2.jpg" },
+    9: { titulo: "Día 9", icono: "🎟️", mensaje: "Vale con tu amor", foto: "fotos/vale2.jpg" },
     10: { titulo: "Día 10", icono: "🏛️", mensaje: "**Nuestra lista de lugares:** En este año que viene, aparte de ir a la playa fuera del país, vamos a ir a pueblear y a algún parque de atracciones, anótalo en tus planes, más información en el 2027 jajaja " },
     11: { titulo: "Día 11", icono: "🎶", mensaje: "Recuerdas nuestra playlist? hoy es un buen día para escucharla..", musica: "https://music.apple.com/co/playlist/honey/pl.u-GgA5klRUo1dvxGD?" },
     12: { titulo: "Día 12", icono: "❤️", mensaje: "Cosas que amo de ti (parte 2): Me encanta cuando te acuestas en mi pecho y ver como tus ojitos se iluminan cada vez que me dices te amo, me encanta que siempre me recibes con un abrazo al llegar a casa y que apesar que tengas mil cosas en la cabeza, siempre tienes espacio para tu hombre." },
