@@ -39,7 +39,7 @@ window.CALENDARIO = {
     2: { titulo: "Día 2", icono: "☕", mensaje: "¿Te acuerdas de la primera vez que fuimos de compras? Yo todavía me acuerdo de cuando compramos el kit de princesas de trendy." },
     3: { titulo: "Día 3", icono: "🎶", mensaje: "Cada vez que suena pienso en ti...", musica: "https://open.spotify.com/track/7o1ct1kgBmvyZ33KRFKX8g?si=2458964a09044c13" },
     4: { titulo: "Día 4", icono: "✨", mensaje: "**Cosas que amo de ti:** Tu sonrisa, tu acento, tu forma de ser, *tu culotee*, los hoyitos de tus mejillas" },
-    5: { titulo: "Día 5", icono: "💌", mensaje: "Vale por un desayuno en la cama, el día que tú elijas." },
+    5: { titulo: "Día 5", icono: "💌", mensaje: "Vale por un desayuno en la cama, el día que tú elijas.", foto: "fotos/vale1.jpg"  },
     6: { titulo: "Día 6", icono: "🍫", mensaje: "Lo que no te he dicho: te admiro muchisimo como mujer y la persona tan fuerte que has sido ~~porque pegas duro jajajaja~~, a pesar de haber pasado por momentos dificiles, sigues teniendo esa energía y alegría que te caracteriza." },
     7: { titulo: "Día 7", icono: "🕯️", mensaje: "Nuestro primer día de velitas juntos!!, vamos a hacer este día muy especial.  ;)" /*, video: "https://www.youtube.com/watch?v=..." */ },
     8: { titulo: "Día 8", icono: "🌙", mensaje: "**Un recuerdo...**", foto:    "fotos/foto1.jpg" },
