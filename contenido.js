@@ -26,7 +26,7 @@ window.CALENDARIO = {
   // true = todas las puertas abiertas para que pruebes en el celular.
   // ¡Ponlo en false antes de mandarle el link!
   // (En tu computador, abriendo el archivo local, siempre se ven todas.)
-  modoPrueba: false,
+  modoPrueba: true,
 
   dias: {
     1: {
@@ -52,11 +52,11 @@ window.CALENDARIO = {
     15: { titulo: "Día 15", icono: "💌", mensaje: "Vale por una noche sin celulares:", foto: "fotos/vale3.jpg" },
     16: { titulo: "Día 16", icono: "🖼️", mensaje: "Mi foto favorita de ti:" },
     17: { titulo: "Día 17", icono: "🤓", mensaje: "Lo que aprendí contigo: Muchas cosas, entre esas, aprendí a ser yo mismo y disfrutar cada día de mi vida, muchísimo más cuando tuy esetás a mi lado, aprendí que voy a ser tu superheroe y la persona que te proteja de ahora en adelante, y que cualquier cosa que te pase, un golpe, una lesión, una tistreza, me duele 20 mil veces más de lo que te duelte a ti" },
-    18: { titulo: "Día 18", icono: "🎬", mensaje: "Un video:" },
+    18: { titulo: "Día 18", icono: "🎬", mensaje: "Un video:", video: "https://youtube.com/shorts/pGBthnhMXH8" },
     19: { titulo: "Día 19", icono: "📝", mensaje: "Pequeña tarea: 'Hoy te toca a ti: mándame una foto de algo que te haga pensar en mí.'" },
     20: { titulo: "Día 20", icono: "💌", mensaje: "Vale por un masaje o por 'ganas cualquier discusión de hoy'", foto: "fotos/vale4.jpg" },
     21: { titulo: "Día 21", icono: "⌚️", mensaje: "Si pudiera revivir un día contigo, sería el día que me escribieron para volver a embarcar, sin pensarlo escribiría que no, que prefiero estar junto a la mujer que amo y formar una familia a su lado." },
-    22: { titulo: "Día 22", icono: "📸", mensaje: "Nuestro año en fotos:" },
+    22: { titulo: "Día 22", icono: "📸", mensaje: "Nuestro año en fotos:", video:"https://youtube.com/shorts/khmk1Hh52nA" },
     23: { titulo: "Día 23", icono: "✨", mensaje: "Promesas para el próximo año: en primer lugar, prometo reducir mis enojos (y principalmente entenderlos), prometo amarte cada día 10 veces más de lo que ya te amo, seguir siendo muy transparente contigo y que nuestra comunicación sea prácticamente telepática jajaja" },
     24: {
       titulo: "¡Feliz Nochebuena!",
