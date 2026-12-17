@@ -26,7 +26,7 @@ window.CALENDARIO = {
   // true = todas las puertas abiertas para que pruebes en el celular.
   // ¡Ponlo en false antes de mandarle el link!
   // (En tu computador, abriendo el archivo local, siempre se ven todas.)
-  modoPrueba: true,
+  modoPrueba: false,
 
   dias: {
     1: {
